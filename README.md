@@ -1,4 +1,4 @@
-﻿# LinguaWeb Releases
+# LinguaWeb Releases
 
 - `latest.json` — канал обновлений приложения.
 - `source.json` — источник для AltStore/SideStore.
