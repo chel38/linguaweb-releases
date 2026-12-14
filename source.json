@@ -6,7 +6,9 @@
   "iconURL": "https://raw.githubusercontent.com/chel38/linguaweb-releases/main/icon.png",
   "headerURL": "https://raw.githubusercontent.com/chel38/linguaweb-releases/main/icon.png",
   "tintColor": "#5B5CF6",
-  "featuredApps": ["com.linguaweb.app"],
+  "featuredApps": [
+    "com.linguaweb.app"
+  ],
   "apps": [
     {
       "name": "LinguaWeb",
@@ -22,7 +24,7 @@
           "version": "1.1",
           "date": "2026-12-14T04:53:00Z",
           "downloadURL": "https://github.com/chel38/linguaweb-releases/releases/download/v1.1.0/LinguaWeb-unsigned.ipa",
-          "size": 1151495,
+          "size": 1153147,
           "minOSVersion": "17.0",
           "localizedDescription": "Smart Translation Engine, контекст, глоссарий, Google Cloud и LLM, согласие при первом запуске."
         }
