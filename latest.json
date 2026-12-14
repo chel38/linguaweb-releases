@@ -1,0 +1,7 @@
+﻿{
+  "version": "1.1",
+  "build": 2,
+  "downloadURL": "https://github.com/chel38/linguaweb-releases/releases/download/v1.1.0/LinguaWeb-unsigned.ipa",
+  "notes": "Smart Translation Engine, контекст и глоссарий, Google Cloud/LLM, экран принятия соглашения, проверка обновлений.",
+  "publishedAt": "2026-12-14T04:53:00Z"
+}

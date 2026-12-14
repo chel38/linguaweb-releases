@@ -1,0 +1,42 @@
+﻿{
+  "name": "LinguaWeb",
+  "identifier": "com.linguaweb.releases",
+  "subtitle": "Переводчик веб-страниц",
+  "description": "Нативный браузер с контекстным переводом страниц. Сохраняет структуру сайта, поддерживает динамический контент и глоссарий.",
+  "iconURL": "https://raw.githubusercontent.com/chel38/linguaweb-releases/main/icon.png",
+  "headerURL": "https://raw.githubusercontent.com/chel38/linguaweb-releases/main/icon.png",
+  "tintColor": "#5B5CF6",
+  "featuredApps": ["com.linguaweb.app"],
+  "apps": [
+    {
+      "name": "LinguaWeb",
+      "bundleIdentifier": "com.linguaweb.app",
+      "developerName": "LinguaWeb",
+      "subtitle": "Переводчик веб-страниц",
+      "localizedDescription": "Нативный браузер с контекстным переводом страниц. Сохраняет структуру сайта, поддерживает динамический контент и глоссарий.",
+      "iconURL": "https://raw.githubusercontent.com/chel38/linguaweb-releases/main/icon.png",
+      "tintColor": "#5B5CF6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-14T04:53:00Z",
+          "downloadURL": "https://github.com/chel38/linguaweb-releases/releases/download/v1.1.0/LinguaWeb-unsigned.ipa",
+          "size": 1151495,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Smart Translation Engine, контекст, глоссарий, Google Cloud и LLM, согласие при первом запуске."
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "LinguaWeb 1.1",
+      "identifier": "linguaweb-1-1",
+      "caption": "Контекстный перевод и правовые документы",
+      "date": "2026-12-14",
+      "tintColor": "#5B5CF6",
+      "notify": true
+    }
+  ]
+}
