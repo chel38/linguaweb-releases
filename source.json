@@ -24,7 +24,7 @@
           "version": "1.2",
           "date": "2026-12-14T05:02:00Z",
           "downloadURL": "https://github.com/chel38/linguaweb-releases/releases/download/v1.2.0/LinguaWeb-unsigned.ipa",
-          "size": 1151555,
+          "size": 1151735,
           "minOSVersion": "17.0",
           "localizedDescription": "Исправлена защита числовых значений, контекст и глоссарий, правовые документы, проверка обновлений."
         }
